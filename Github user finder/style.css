@@ -1,0 +1,75 @@
+body{
+    background-color:#1e272e ;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+h2{
+    color: white;
+    margin-top: 50px;
+    font-weight: bold;
+}
+
+.container {
+    background: #1e272e; 
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    width: 350px;
+    text-align: center;
+    color: white;
+    margin: 50px auto; 
+}
+
+.container input {
+    width: 85%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 2px solid #485460;
+    background: #2f3542;
+    color: white;
+    outline: none;
+    font-size: 16px;
+}
+
+.container input:focus {
+    border-color: #34e7e4; 
+}
+
+.container button {
+    width: 93%;
+    padding: 12px;
+    background-color: #34e7e4;
+    color: #1e272e;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.container button:hover {
+    background-color: #0fbcf9;
+    transform: translateY(-2px);
+}
+
+#profile {
+    margin-top: 20px;
+    text-align: left; 
+}
+
+.github-card {
+    background: #2f3542;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #485460;
+}
+
+.github-card img {
+    border-radius: 50%;
+    border: 3px solid #34e7e4;
+    display: block;
+    margin: 0 auto 10px;
+}
